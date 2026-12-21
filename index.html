@@ -66,14 +66,14 @@ a{color:var(--agent)}
   <section style="--c:var(--agent)" id="narr-s"><h2>What the narrator said</h2><table id="narr"></table></section>
 
   <p class="note" id="howfresh"></p>
-  <p class="note">HOI4 Live Tools is free and open source: <a href="https://github.com/klimPaskov/HOI4-Live-Tools">github.com/klimPaskov/HOI4-Live-Tools</a>.
+  <p class="note">HOI4 Live Tools is free and open source: <a href="https://github.com/hoops-mccann-dev/HOI4-Live-Tools">github.com/hoops-mccann-dev/HOI4-Live-Tools</a>.
   This page shows the agent's own log of a Hearts of Iron IV run, in plain words. "Verified" means the game showed the change after the order;
   "failed" means it did not, with the reason the agent logged.</p>
 </main>
 <script>
 "use strict";
-const API = "https://api.github.com/repos/klimPaskov/hoi4-live-log/contents/live.json?ref=data";
-const RAW = "https://raw.githubusercontent.com/klimPaskov/hoi4-live-log/data/live.json";
+const API = "https://api.github.com/repos/hoops-mccann-dev/hoi4-live-log/contents/live.json?ref=data";
+const RAW = "https://raw.githubusercontent.com/hoops-mccann-dev/hoi4-live-log/data/live.json";
 const EVERY = 90;   // seconds between checks (GitHub allows 60 unauthenticated checks an hour per network)
 const START = "6 Dec, 12:00 EET (10:00 UTC)";
 let data = null, source = "", lastOk = 0, filter = "all", timer = null;
